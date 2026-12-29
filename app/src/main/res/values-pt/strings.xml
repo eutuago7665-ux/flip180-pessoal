@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Flip 180</string>
+    <string name="app_subtitle">Trava a tela em retrato invertido (180°) sobre outros aplicativos</string>
+    <string name="logo_content_description">Ícone do Flip 180</string>
+
+    <string name="status_label">Status atual</string>
+    <string name="status_active">Rotação 180° ATIVA</string>
+    <string name="status_inactive">Rotação normal (desativado)</string>
+
+    <string name="permission_granted">Permissão de sobreposição: concedida</string>
+    <string name="permission_missing">Permissão de sobreposição: pendente</string>
+
+    <string name="btn_enable_180">Ativar rotação 180°</string>
+    <string name="btn_disable_180">Desativar e voltar ao normal</string>
+    <string name="btn_grant_overlay">Conceder permissão de sobreposição</string>
+    <string name="btn_privacy">Privacidade e permissões</string>
+
+    <string name="hint_usage">Quando ativo, uma notificação persistente permite restaurar a orientação normal a qualquer momento.</string>
+
+    <string name="dialog_overlay_title">Permissão de sobreposição necessária</string>
+    <string name="dialog_overlay_message">O Flip 180 utiliza uma janela transparente e não interativa de 1x1 pixel apenas para manter a tela invertida em 180° sobre outros aplicativos.\n\nO app nunca lê o conteúdo da tela, não interfere nos toques e funciona 100% offline, sem coletar nenhum dado.</string>
+    <string name="dialog_overlay_positive">Abrir configurações</string>
+    <string name="dialog_cancel">Cancelar</string>
+
+    <string name="dialog_privacy_title">Privacidade e Segurança de Dados</string>
+    <string name="dialog_privacy_message">O Flip 180 não coleta, armazena nem compartilha nenhum dado pessoal.\n\n• 100% offline (sem permissão de internet)\n• Sem anúncios, telemetria ou rastreamento\n• A permissão de sobreposição serve apenas para controlar a orientação da tela\n• A permissão de notificação exibe o atalho rápido para desativar quando o serviço está ativo</string>
+    <string name="dialog_ok">Entendi</string>
+
+    <string name="notification_channel_name">Controle de Rotação 180°</string>
+    <string name="notification_channel_desc">Mantém o serviço de rotação 180° ativo em segundo plano</string>
+    <string name="notification_title">Flip 180 ativo</string>
+    <string name="notification_text">Tela travada em retrato invertido (180°). Toque em Desativar para restaurar.</string>
+    <string name="notification_action_stop">Desativar</string>
+</resources>

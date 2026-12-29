@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#1D4ED8</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_primary_container">#DBEAFE</color>
+    <color name="brand_on_primary_container">#1E3A8A</color>
+
+    <color name="brand_primary_dark">#38BDF8</color>
+    <color name="brand_on_primary_dark">#082F49</color>
+    <color name="brand_primary_container_dark">#0C4A6E</color>
+    <color name="brand_on_primary_container_dark">#E0F2FE</color>
+
+    <color name="status_active">#15803D</color>
+    <color name="status_inactive">#64748B</color>
+</resources>
